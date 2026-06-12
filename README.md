@@ -1,3 +1,3 @@
 # Base Trading Bot
 
-Base 
+Base Trading Bot is an offline-first, 
