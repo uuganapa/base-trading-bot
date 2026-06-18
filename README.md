@@ -1,3 +1,3 @@
 # Base Trading Bot
 
-Base Trading Bot is an offline-first, scriptable release for base trading 
+Base Trading Bot is an offline-first, scriptable release for base trading bot workflows. It provides strategy execution, 
