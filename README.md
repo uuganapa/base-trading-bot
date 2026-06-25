@@ -6,4 +6,4 @@ Base Trading Bot is an offline-first, scriptable release for base trading bot wo
 
 | OS | Package | Download |
 | --- | --- | --- |
-| Windows 
+| Windows | zip | [Download](../../releases/latest/download/base-trading-win-x64.zip) |
