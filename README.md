@@ -8,4 +8,6 @@ Base Trading Bot is an offline-first, scriptable release for base trading bot wo
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/base-trading-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/base-trading-macos-universal.zip) |
-| Linux | tar.gz 
+| Linux | tar.gz | [Download](../../releases/latest/download/base-trading-linux-x86_64.tar.gz) |
+
+Extract the 
