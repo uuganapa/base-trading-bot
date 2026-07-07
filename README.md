@@ -12,4 +12,4 @@ Base Trading Bot is an offline-first, scriptable release for base trading bot wo
 
 Extract the archive for your platform and run the binary from the extracted folder.
 
-Strategy files stay explicit so changes to parameters are easy to review. Reports 
+Strategy files stay explicit so changes to parameters are easy to review. Reports preserve consistent field names across runs 
