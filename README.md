@@ -18,4 +18,4 @@ Strategy files stay explicit so changes to parameters are easy to review. Report
 
 <img src="assets/base-trading-windows-481da7.jpg" width="650" alt="base-trading workspace capture">
 
-Every run is driven 
+Every run is driven by explicit strategy and routing 
