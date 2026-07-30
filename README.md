@@ -22,4 +22,5 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 
 ## Features
 
-- Strategy execution engine with deterministic step 
+- Strategy execution engine with deterministic step logs.
+- Order routing planner 
