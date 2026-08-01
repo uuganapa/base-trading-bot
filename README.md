@@ -25,4 +25,5 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 - Strategy execution engine with deterministic step logs.
 - Order routing planner with configurable venue rules.
 - Backtesting hooks for local candle datasets.
-- Scriptable JSON output 
+- Scriptable JSON output and offline-first operation.
+- Review 
