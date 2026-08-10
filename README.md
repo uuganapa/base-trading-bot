@@ -27,4 +27,4 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 - Backtesting hooks for local candle datasets.
 - Scriptable JSON output and offline-first operation.
 - Review every planned action against current conditions before connecting a live adapter.
-- Per-step logs capture decisions 
+- Per-step logs capture decisions and timing details for later 
