@@ -31,4 +31,4 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 
 ## Getting Started
 
-1. 
+1. Download the archive for your 
