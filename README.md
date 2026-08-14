@@ -32,4 +32,4 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 ## Getting Started
 
 1. Download the archive for your platform and extract it.
-2. 
+2. Prepare strategy, routing, and market 
