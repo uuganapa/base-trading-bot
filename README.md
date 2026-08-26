@@ -34,4 +34,4 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 1. Download the archive for your platform and extract it.
 2. Prepare strategy, routing, and market data files.
 3. Run the local executor or a backtest with your configuration.
-4. Review the 
+4. Review the trade log and routing summary 
