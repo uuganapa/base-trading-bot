@@ -36,4 +36,6 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 3. Run the local executor or a backtest with your configuration.
 4. Review the trade log and routing summary in the output report.
 
-Keep input files and output reports together so scenarios are easy to reproduce. Extract the archive and review sample strategy inputs 
+Keep input files and output reports together so scenarios are easy to reproduce. Extract the archive and review sample strategy inputs before the first run.
+
+Keep 
