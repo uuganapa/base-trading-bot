@@ -38,4 +38,8 @@ Every run is driven by explicit strategy and routing inputs, making it easy to c
 
 Keep input files and output reports together so scenarios are easy to reproduce. Extract the archive and review sample strategy inputs before the first run.
 
-Keep strategy inputs and generated reports together so each evaluation is easy 
+Keep strategy inputs and generated reports together so each evaluation is easy to repeat.
+
+## Screenshots
+
+The 
