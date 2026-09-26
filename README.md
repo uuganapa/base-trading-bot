@@ -42,4 +42,5 @@ Keep strategy inputs and generated reports together so each evaluation is easy t
 
 ## Screenshots
 
-The gallery shows the remaining platform 
+The gallery shows the remaining platform views and a sample result.
+
