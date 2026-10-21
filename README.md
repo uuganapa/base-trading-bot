@@ -47,4 +47,5 @@ The gallery shows the remaining platform views and a sample result.
 | Preview 1 | Preview 2 |
 | --- | --- |
 | <img src="assets/base-trading-linux-900be4.png" width="380" alt="base-trading terminal session"> | <img src="assets/base-trading-macos-463953.webp" width="380" alt="base-trading terminal session"> |
-| <img src="assets/base-trading-view1-51115b.webp" width="380" 
+| <img src="assets/base-trading-view1-51115b.webp" width="380" alt="base-trading console log"> |  |
+
