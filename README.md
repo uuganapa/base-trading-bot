@@ -53,4 +53,4 @@ Local validation checks strategy fields, order limits, and required input files.
 
 ## Limitations
 
-The 
+The release simulates execution locally and 
