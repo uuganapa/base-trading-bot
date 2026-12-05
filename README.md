@@ -53,4 +53,4 @@ Local validation checks strategy fields, order limits, and required input files.
 
 ## Limitations
 
-The release simulates execution locally and never places live orders. Market data and routing rules must be supplied by the operator, 
+The release simulates execution locally and never places live orders. Market data and routing rules must be supplied by the operator, and results do not guarantee 
