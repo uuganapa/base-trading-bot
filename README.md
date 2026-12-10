@@ -55,4 +55,6 @@ Local validation checks strategy fields, order limits, and required input files.
 
 The release simulates execution locally and never places live orders. Market data and routing rules must be supplied by the operator, and results do not guarantee future performance.
 
-Released under the 
+Released under the MIT license; see [LICENSE](LICENSE).
+
+Strategy 
