@@ -57,4 +57,4 @@ The release simulates execution locally and never places live orders. Market dat
 
 Released under the MIT license; see [LICENSE](LICENSE).
 
-Strategy 
+Strategy files stay explicit so changes to 
